@@ -171,6 +171,7 @@ The resources below prioritize official search-engine tools, mature open-source 
 
 [Prerender](https://prerender.io/)
 > Prerender serves 100% cached versions of your web pages to search engine bots that have problems executing JavaScript.
+- [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) — Free, open-source (MIT) Google Trends CLI & MCP server (`pytrends` alternative) that calibrates daily search volume via 59 public Google Ads anchors across 7 regions ([interactive demo & anchors](https://meka.im/google-trends-for-agent)).
 
 ## AI Search, GEO, and Agent Accessibility
 
