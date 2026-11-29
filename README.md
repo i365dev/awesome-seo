@@ -244,6 +244,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [META SEO inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef)
 > The view tool for meta data of website.
 
+[CiteLens](https://chromewebstore.google.com/detail/digdkkppehcbcbcoegephkocijhmmdlc)
+> Chrome extension for inspecting 10 AI search crawlers in robots.txt, validating /llms.txt for HTML Soft-404 traps, and checking JSON-LD structured data locally.
+
 ## Blog/Twitter
 
 [SEO Twitter List](https://twitter.com/i/lists/1341048200677842950)
