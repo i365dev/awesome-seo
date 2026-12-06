@@ -108,6 +108,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Google Trends](https://trends.google.com/trends/explore)
 > Compare relative search interest and trends across topics, regions, and time; not a source of absolute search volume.
 
+[SpecStream](https://specstream.ai/backlinks-api)
+> Web search API ($1/1,000 fast), link graph and domain authority index (223.9M domains), and drop-in Google Custom Search JSON API replacement.
+
 ### Technical auditing and structured data
 
 [Google Rich Results Test](https://search.google.com/test/rich-results)
