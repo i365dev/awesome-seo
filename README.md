@@ -172,6 +172,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Prerender](https://prerender.io/)
 > Prerender serves 100% cached versions of your web pages to search engine bots that have problems executing JavaScript.
 
+[StructMint PageSpeed & Lighthouse Bulk Auditor](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit)
+> Open-source MIT MCP gateway, n8n regression-watch workflow, and pay-per-event Apify Actor for bulk Mobile/Desktop PageSpeed Insights, Core Web Vitals, CrUX telemetry, and XML sitemap/OWASP header audits.
+
 ## AI Search, GEO, and Agent Accessibility
 
 **Generative Engine Optimization (GEO)** is best approached as a discoverability and measurement problem—not a replacement for SEO, nor a promise of getting cited by a model. Start with useful original content, stable URLs, accessible HTML text, descriptive titles, internal links, and structured data consistent with visible page content.
