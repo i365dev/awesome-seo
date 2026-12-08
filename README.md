@@ -244,6 +244,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [META SEO inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef)
 > The view tool for meta data of website.
 
+[SERP AI](https://neocortexai.in/serp-ai)
+> AI-powered Chrome extension for Google SERP analysis, keyword research, and SEO/AEO insights.
+
 ## Blog/Twitter
 
 [SEO Twitter List](https://twitter.com/i/lists/1341048200677842950)
