@@ -244,6 +244,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [META SEO inspector](https://chrome.google.com/webstore/detail/meta-seo-inspector/ibkclpciafdglkjkcibmohobjkcfkaef)
 > The view tool for meta data of website.
 
+[SERP AI](https://chromewebstore.google.com/detail/mcfkledjkojknnjnbfchciinbplkjdhb)
+> Google Search SEO analyzer, content gap checker, and daily keyword rank tracker ([Firefox](https://addons.mozilla.org/en-US/firefox/addon/serp-ai-google-search-seo/), [Website](https://neocortexai.in/serp-ai)).
+
 ## Blog/Twitter
 
 [SEO Twitter List](https://twitter.com/i/lists/1341048200677842950)
