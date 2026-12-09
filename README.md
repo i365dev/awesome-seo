@@ -108,6 +108,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Google Trends](https://trends.google.com/trends/explore)
 > Compare relative search interest and trends across topics, regions, and time; not a source of absolute search volume.
 
+[OLEG x402 GEO, SEO & Technical Audit APIs](https://x402.fored.id/mcp)
+> Open-source Streamable HTTP MCP server & HTTP 402 (Base USDC) API suite (`geo-ai-readiness-audit`, `llms-txt-audit`, `seo-meta-audit`, `sitemap-robots-crawl`, `dns-tls-audit`) with free sample endpoints and instant web scanner at [fored.id/audit](https://fored.id/audit). ([GitHub](https://github.com/foredstudio/oleg-x402-tools))
+
 ### Technical auditing and structured data
 
 [Google Rich Results Test](https://search.google.com/test/rich-results)
