@@ -196,6 +196,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [WAI-ARIA Authoring Practices](https://www.w3.org/WAI/ARIA/apg/)
 > Accessible, semantically labeled buttons, forms, and navigation improve usability for people and can help browser-based agents interpret interactions. ARIA alone does not guarantee agent compatibility.
 
+[ai-crawler-check](https://github.com/codeaustral-oss/ai-crawler-check)
+> Zero-dependency MIT Node.js CLI and GitHub Action that audits `robots.txt` policies for `OAI-SearchBot`, `Claude-SearchBot`, and `PerplexityBot`, `llms.txt` availability, and `sameAs` entity schema.
+
 ### Experimental rather than required
 
 [llms.txt proposal](https://llmstxt.org/)
