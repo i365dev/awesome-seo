@@ -125,6 +125,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+[ZeusAI AI-Readiness & /llms.txt Scanner](https://zeusai.pro/tools/ai-readiness-audit)
+> Free 12-point technical SEO, GEO, and security audit checking `/llms.txt`, AI crawler `robots.txt` directives, Schema.org JSON-LD, OpenGraph, HSTS/CSP headers, plus an instant `/llms.txt` generator and live 73-domain AI-Readiness benchmark.
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
