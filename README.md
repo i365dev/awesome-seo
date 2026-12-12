@@ -120,6 +120,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 > Google's open-source audits for page performance, accessibility, SEO, and best practices.
 
 [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci)
+
+[money-sitemap-seo-actor](https://github.com/mheci/money-sitemap-seo-actor)
+> Zero-dependency Node.js CLI, GitHub Action, and Apify Actor for sitemap.xml, canonical, duplicate content, and broken-link technical SEO audits (0–100 score).
 > Run Lighthouse audits and regression assertions in continuous integration.
 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
