@@ -125,6 +125,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+[RST Live SEO & AI Search Grader](https://realityshiftingtech.com/free-audit)
+> Free, ungated 5-second live HTTP scanner checking TTFB, title and H1 hygiene, JSON-LD schema, `/llms.txt`, and AI crawler policies (`GPTBot`, `ClaudeBot`, `PerplexityBot`) with peer benchmarks across 210 audited sites.
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
