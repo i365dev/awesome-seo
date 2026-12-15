@@ -133,6 +133,9 @@ flowchart TD
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > 成熟的网站爬虫和技术 SEO 审计工具，可排查断链、重定向、元数据与站内结构；免费版单次可抓取 500 个 URL。
 
+[MD_Audit](https://github.com/calderbuild/MD_Audit)
+> 开源 Markdown 技术 SEO 诊断工具，结合确定性规则检查与大模型语义分析，在发布前排查结构、元数据与内容问题。
+
 ### 其他常用工具
 
 [ahrefs](https://ahrefs.com/)
