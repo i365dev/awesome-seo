@@ -125,6 +125,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+[SearchOps SEO Audit](https://qordjr2037-ctrl.github.io/workflow-playbooks/searchops/)
+> Free browser-based technical SEO auditor for redirect chains, canonical/noindex conflicts, robots.txt/sitemap checks, and JSON-LD schema validation.
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
