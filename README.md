@@ -125,6 +125,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+[BoringRank Backlink 9-Layer Audit Kit](https://github.com/boringrank/backlink-9-layer-audit-kit)
+> Open-source (MIT) 9-layer backlink qualification rubric and zero-dependency Python CLI for logged-out HTTP 200, HTML `<a>` anchor, `rel` attribution, and `noindex` auditing, backed by empirical audit benchmarks across 29 live websites and 1,950+ directories.
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
