@@ -125,6 +125,8 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Open-source (MIT) GEO/SEO technical audit MCP server for Claude Code, Codex, and Cursor: locally checks `robots.txt` across 16 AI crawlers, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure with zero API key.
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
