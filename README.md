@@ -110,6 +110,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 
 ### Technical auditing and structured data
 
+[MultiLipi Free SEO & AI/GEO Tools](https://multilipi.com/tools)
+> Suite of 10+ free browser tools for technical SEO, Schema.org generation/validation, hreflang checks, robots.txt, sitemaps, canonicals, and llms.txt generation.
+
 [Google Rich Results Test](https://search.google.com/test/rich-results)
 > Google's official test for structured data eligible for rich-result features in Google Search.
 
