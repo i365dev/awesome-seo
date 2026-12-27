@@ -214,7 +214,10 @@ The resources below prioritize official search-engine tools, mature open-source 
 > Cloudflare's Bot Preference Sync can **prepend managed rules** to an existing robots.txt, based on the zone's policies. Read the **final public** `https://your-domain.example/robots.txt`, not just the file in Git, and check for conflicts.
 
 [Cloudflare: AI Crawl Control](https://developers.cloudflare.com/ai-crawl-control/get-started/)
-> Review **AI Crawl Control → Crawlers / Directives** for request outcomes and robots policy. On Free plans, crawler recognition is primarily user-agent based; don't treat this dashboard as independently verified attribution.\n\n[AI Crawler Access & llms.txt Checker](https://domain-audit-free.timotheebusch.workers.dev/ai-crawler-access)\n> Free open-source checker that compares `robots.txt` rules against actual edge HTTP responses for 11 AI bots (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) and validates `/llms.txt` for soft-404s.
+> Review **AI Crawl Control → Crawlers / Directives** for request outcomes and robots policy. On Free plans, crawler recognition is primarily user-agent based; don't treat this dashboard as independently verified attribution.
+
+[AI Crawler Access & llms.txt Checker](https://domain-audit-free.timotheebusch.workers.dev/ai-crawler-access)
+> Free open-source checker that compares `robots.txt` rules against actual edge HTTP responses for 11 AI bots (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) and validates `/llms.txt` for soft-404s.
 
 [Cloudflare: bot false positives](https://developers.cloudflare.com/bots/troubleshooting/false-positives/)
 > Bot Fight Mode can challenge legitimate clients and **cannot be skipped with a WAF custom rule**. Super Bot Fight Mode supports targeted Skip rules. Inspect **Security Events / Analytics** before changing protections.
