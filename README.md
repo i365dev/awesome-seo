@@ -226,6 +226,10 @@ The resources below prioritize official search-engine tools, mature open-source 
 4. Resolve unintended challenges **only for known-good traffic on public read-only paths**. Do not broadly bypass protections for every user agent claiming to be a search bot; keep downloads, paid content, APIs, and write actions behind their original authorization and anti-abuse controls.
 5. Recheck after changes to DNS proxy/CDN, robots.txt, WAF, or bot settings. Record actual fetch responses rather than assuming a configuration toggle guarantees indexing or referrals.
 
+
+[GEO Citation X-Ray & 28-Brand AI Search Readiness Benchmark](https://github.com/XingMXTeam/ai-search-readiness-benchmark)
+> Open empirical dataset (JSON/CSV) auditing 28 Shopify and SaaS sites on AI search crawler behavior, raw no-JS HTML visibility, and structured shopping/software data, paired with a free web auditor and Remote MCP (`https://maoxunxing.com/ai/geo-health-check/`).
+
 ## Chrome Plugins
 
 [SimilarWeb](https://chrome.google.com/webstore/detail/similarweb-traffic-rank-w/hoklmmgfnpapgjgcpechhaamimifchmp)
