@@ -172,6 +172,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Prerender](https://prerender.io/)
 > Prerender serves 100% cached versions of your web pages to search engine bots that have problems executing JavaScript.
 
+[BestAffiliatePrograms.cc Competitor-Mention Finder](https://bestaffiliateprograms.cc/tools/competitor-mentions)
+> Free tool (first 3 results, no account) and keyless remote MCP (`find_publishers`) that finds comparison articles and AI-cited roundups covering your competitors while leaving your product out, with verified public contacts.
+
 ## AI Search, GEO, and Agent Accessibility
 
 **Generative Engine Optimization (GEO)** is best approached as a discoverability and measurement problem—not a replacement for SEO, nor a promise of getting cited by a model. Start with useful original content, stable URLs, accessible HTML text, descriptive titles, internal links, and structured data consistent with visible page content.
