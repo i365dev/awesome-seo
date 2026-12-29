@@ -127,6 +127,8 @@ The resources below prioritize official search-engine tools, mature open-source 
 
 ### Other established tools
 
+- [RankInPublic](https://rankinpublic.xyz/agents) — DR 55 SaaS & AI launch directory with a zero-auth Agent Submission API (`POST /api/agent/submit`), remote MCP server (`/api/mcp`), and free dofollow backlink verification.
+
 [advertools](https://github.com/eliasdabbas/advertools)
 > Python library providing a comprehensive set of SEO and digital marketing tools.
 
