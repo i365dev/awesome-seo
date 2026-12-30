@@ -127,6 +127,7 @@ The resources below prioritize official search-engine tools, mature open-source 
 
 ### Other established tools
 
+- [PulseAgent](https://pulseagent.io) - Free AI search visibility (GEO) and buyer-readiness audit tool with live domain scoring and open-source MCP integration.
 [advertools](https://github.com/eliasdabbas/advertools)
 > Python library providing a comprehensive set of SEO and digital marketing tools.
 
