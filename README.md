@@ -172,6 +172,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Prerender](https://prerender.io/)
 > Prerender serves 100% cached versions of your web pages to search engine bots that have problems executing JavaScript.
 
+[WareRushAI](https://warerushai.com)
+> European e-commerce ERP & catalog platform featuring 18-language AI SEO enrichment, AI Photo Studio, and margin-aware Dynamic Repricer across 30+ webshops and 165+ Mirakl marketplaces.
+
 ## AI Search, GEO, and Agent Accessibility
 
 **Generative Engine Optimization (GEO)** is best approached as a discoverability and measurement problem—not a replacement for SEO, nor a promise of getting cited by a model. Start with useful original content, stable URLs, accessible HTML text, descriptive titles, internal links, and structured data consistent with visible page content.
