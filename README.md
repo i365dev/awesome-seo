@@ -125,6 +125,9 @@ The resources below prioritize official search-engine tools, mature open-source 
 [Screaming Frog SEO Spider](https://www.screamingfrog.co.uk/seo-spider/)
 > Established desktop crawler for technical SEO, including broken links, redirects, and metadata; the free version crawls up to 500 URLs per run.
 
+[Verpeak AI Bots Checker](https://verpeak.com/tools/ai-bots-checker)
+> Free diagnostic tool that audits `robots.txt` directives and live HTTP/WAF responses across 42 AI search, training, and user-triggered crawlers (including `OAI-SearchBot`, `GPTBot`, `Claude-SearchBot`, and `PerplexityBot`).
+
 ### Other established tools
 
 [advertools](https://github.com/eliasdabbas/advertools)
